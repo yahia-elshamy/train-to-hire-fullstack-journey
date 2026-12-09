@@ -1,0 +1,74 @@
+# Train to Hire | Full-Stack Development Journey
+
+A hands-on learning journey documenting my progress
+through the ITIDA Train to Hire program, delivered by Sprints.
+
+This repository contains my practical work, coding tasks,
+technical exercises, sprint projects, and final graduation project.
+
+## Program Overview
+
+- Program: ITIDA Train to Hire
+- Track: Full-Stack Software Development
+- Duration: 16 Weeks
+- Training Hours: 500
+- Sprints: 8
+
+## Tech Stack
+
+- HTML & CSS
+- JavaScript
+- TypeScript
+- Node.js
+- Express.js
+- Databases
+- Front-End Development
+- Testing & CI/CD
+- Docker & Cloud Deployment
+
+## Learning Roadmap
+
+| Sprint | Topic                         | Status         |
+| ------ | ----------------------------- | -------------- |
+| 01     | Web Foundations               | ⏳ Not Started |
+| 02     | JavaScript & TypeScript       | ⏳ Not Started |
+| 03     | Node.js Fundamentals          | ⏳ Not Started |
+| 04     | REST APIs with Express        | ⏳ Not Started |
+| 05     | Databases & Data Layer        | ⏳ Not Started |
+| 06     | Authentication & API Security | ⏳ Not Started |
+| 07     | Front End                     | ⏳ Not Started |
+| 08     | Testing, CI/CD & Cloud        | ⏳ Not Started |
+
+## Foundations
+
+- [Git](./foundations/git)
+- [Linux](./foundations/linux)
+- [SQL](./foundations/sql)
+- [Docker](./foundations/docker)
+- [GenAI](./foundations/genai)
+
+## Sprint Projects
+
+Coming soon...
+
+## Graduation Project
+
+Order-to-Delivery Platform
+
+## Repository Structure
+
+See the folders above to explore individual tasks,
+projects, and technical documentation.
+
+## Author
+
+Yahia Ahmed Mohamed
+
+- [LinkedIn](https://linkedin.com/in/yahia-el-shamy)
+- [Portfolio](https://yahia-elshamy.vercel.app/)
+- [GitHub](https://github.com/YOUR_USERNAME)
+
+---
+
+This repository reflects my personal learning and implementation.
+All code and solutions are my own unless otherwise stated.
