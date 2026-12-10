@@ -41,11 +41,9 @@ technical exercises, sprint projects, and final graduation project.
 
 ## Foundations
 
-- [Git](./foundations/git)
-- [Linux](./foundations/linux)
-- [SQL](./foundations/sql)
-- [Docker](./foundations/docker)
-- [GenAI](./foundations/genai)
+| Domain | Task / Topic | Deliverable | Status |
+| :--- | :--- | :--- | :---: |
+| **Git** | [Propose a Modern Distributed Git Workflow](./foundations/git/task-01-distributed-git-workflow/) | Migration Proposal & Branching Diagram | ✅ Completed |
 
 ## Sprint Projects
 
