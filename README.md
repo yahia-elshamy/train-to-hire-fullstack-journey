@@ -44,6 +44,7 @@ technical exercises, sprint projects, and final graduation project.
 | Domain | Task / Topic | Deliverable | Status |
 | :--- | :--- | :--- | :---: |
 | **Git** | [Propose a Modern Distributed Git Workflow](./foundations/git/task-01-distributed-git-workflow/) | Migration Proposal & Branching Diagram | ✅ Completed |
+| **Linux** | [WSL & Linux Essentials Onboarding Guide](./foundations/linux/task-01-wsl-linux-onboarding/) | Onboarding Email & Security Best Practices | ✅ Completed |
 
 ## Sprint Projects
 

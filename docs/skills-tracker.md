@@ -3,3 +3,9 @@
 - [x] Git File Lifecycle (Working Copy, Staging Area, Local Repository)
 - [x] Daily Workflow & Linear History (`git pull --rebase`, `git add`, `git commit`, `git push`)
 - [x] Staged Release Branching Strategy (`main` & `develop` with feature branches)
+
+### Linux & Command Line (WSL)
+- [x] Windows Subsystem for Linux (WSL) Setup & CLI Navigation
+- [x] File Inspection & Hidden Dotfiles (`ls`, `ls -a`, `ls -l`)
+- [x] Built-in CLI Documentation (`--help` vs. `man`)
+- [x] Unix File Permissions (`rwx`) & `/home` Directory Isolation
