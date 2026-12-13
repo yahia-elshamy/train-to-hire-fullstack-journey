@@ -9,3 +9,6 @@
 - [x] File Inspection & Hidden Dotfiles (`ls`, `ls -a`, `ls -l`)
 - [x] Built-in CLI Documentation (`--help` vs. `man`)
 - [x] Unix File Permissions (`rwx`) & `/home` Directory Isolation
+- [x] POSIX Text Processing Streams (`cat`, `grep -i`, `uniq`, `tr`)
+- [x] Shell Piping (`|`) & Standard Output Redirection (`>`)
+- [x] Headless Terminal File Editing (`nano`)
