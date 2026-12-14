@@ -12,3 +12,10 @@
 - [x] POSIX Text Processing Streams (`cat`, `grep -i`, `uniq`, `tr`)
 - [x] Shell Piping (`|`) & Standard Output Redirection (`>`)
 - [x] Headless Terminal File Editing (`nano`)
+
+### SQL & Relational Databases (PostgreSQL)
+- [x] Schema Initialization & `SERIAL` Primary Keys (`pgAdmin 4`)
+- [x] Multi-Table `INNER JOIN` & Single-Letter Table Aliasing (`C`, `O`, `P`)
+- [x] Pattern Matching & Conditional Filtering (`WHERE`, `AND`, `LIKE`)
+- [x] Data Aggregation & Group Filtering (`SUM`, `GROUP BY`, `HAVING`)
+- [x] Data Quality Auditing & Orphan Record Detection (`LEFT JOIN` + `IS NULL`)

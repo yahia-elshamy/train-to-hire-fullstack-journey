@@ -9,3 +9,7 @@
 ### Foundations: Linux (Task 02)
 - **Completed:** [Task 02: ML Data Preprocessing Log Cleanup Pipeline](../foundations/linux/task-02-ml-log-preprocessing-pipeline/)
 - **Key Takeaway:** Built a zero-overhead POSIX shell one-liner (`cat | grep -i | uniq | tr`) to filter, deduplicate, and flatten raw server logs into a single comma-separated stream for ML ingestion, and documented the workflow via `nano`.
+
+### Foundations: SQL (Task 01)
+- **Completed:** [Task 01: Executive Sales Report — Multi-Table Joins & Data Quality](../foundations/sql/task-01-executive-sales-report/)
+- **Key Takeaway:** Built a multi-table PostgreSQL aggregation query (`INNER JOIN`, `SUM`, `GROUP BY`, `HAVING`) to report high-value Tech sales and used a `LEFT JOIN` anti-join (`WHERE C.id IS NULL`) to uncover 3 orphan orders ($950.00 in unattributed revenue) hidden by standard inner joins.

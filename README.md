@@ -46,6 +46,7 @@ technical exercises, sprint projects, and final graduation project.
 | **Git** | [Propose a Modern Distributed Git Workflow](./foundations/git/task-01-distributed-git-workflow/) | Migration Proposal & Branching Diagram | ✅ Completed |
 | **Linux** | [WSL & Linux Essentials Onboarding Guide](./foundations/linux/task-01-wsl-linux-onboarding/) | Onboarding Email & Security Best Practices | ✅ Completed |
 | **Linux** | [ML Data Preprocessing Log Cleanup Pipeline](./foundations/linux/task-02-ml-log-preprocessing-pipeline/) | Shell One-Liner Pipeline & MLOps Proposal | ✅ Completed |
+| **SQL** | [Executive Sales Report: Multi-Table Joins & Data Quality](./foundations/sql/task-01-executive-sales-report/) | Multi-Table SQL Script, CSV Export & Data Quality Report | ✅ Completed |
 
 ## Sprint Projects
 

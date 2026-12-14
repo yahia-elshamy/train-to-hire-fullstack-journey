@@ -1,0 +1,27 @@
+Subject: End-of-Month Executive Sales Report & Data Quality Findings
+
+Hi VP of Operations,
+
+Please find attached the end-of-month executive sales report (exported as report_export.csv), as requested. This report consolidates our customer, order, and product data, specifically highlighting our high-value customers (total purchases > $50) with completed transactions in the Tech categories.
+
+While compiling this report, Elena and I also investigated the recent concerns raised by the customer service team regarding disconnected transactions. I ran a structural data quality check on our production tables and identified a specific issue with "orphan" records—these are active orders in our system that are not linked to any valid customer profile.
+
+Here are the specific findings from my analysis:
+
+##### 1. Data Quality Findings
+**Total Orphan Records Found:** 3 orphan order records (referencing non-existent customer IDs: 999, 888, and 777).
+
+##### 2. Methodology & Technical Breakdown
+**Why these records were previously hidden:** In our main executive sales query, we used an `INNER JOIN` between the `customers` and `orders` tables. An `INNER JOIN` acts as a strict filter that only returns rows where a matching `customer_id` exists in both tables, automatically dropping any order whose `customer_id` is missing from the `customers` table. To uncover these hidden records, I ran a separate diagnostic query using a `LEFT JOIN` starting from the `orders` table to the `customers` table (`WHERE C.id IS NULL`). Unlike an `INNER JOIN`, a `LEFT JOIN` preserves every row from the `orders` table and fills in `NULL` for missing customer profiles, exposing the 3 unlinked orders.
+
+##### 3. Reporting Impact
+**How this affects our reporting:** Because the 3 orphan records were excluded by the `INNER JOIN` in the consolidated sales report, our final report omitted 3 completed Tech transactions (amounting to $950.00 in unattributed revenue) and reduced the underlying order row count from 50 total orders down to 47 valid customer-linked orders. Resolving this referential integrity gap is essential so that all legitimate revenue is accurately attributed in executive reporting.
+
+I have included my SQL script (sales_report_queries.sql) which details both the consolidated sales query and the specific data quality check used to isolate these orphan records.
+
+Please let me know if you would like me to work with the data engineering team to quarantine or patch these disconnected order records before we finalize the quarterly earnings.
+
+Best regards,
+
+Yahia Ahmed Elshamy
+Junior Database Analyst, CartGrid E-commerce
