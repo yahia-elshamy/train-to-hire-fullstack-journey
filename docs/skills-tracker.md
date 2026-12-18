@@ -19,3 +19,9 @@
 - [x] Pattern Matching & Conditional Filtering (`WHERE`, `AND`, `LIKE`)
 - [x] Data Aggregation & Group Filtering (`SUM`, `GROUP BY`, `HAVING`)
 - [x] Data Quality Auditing & Orphan Record Detection (`LEFT JOIN` + `IS NULL`)
+
+### Containerization with Docker
+- [x] Dockerfile Authoring & Layer Caching Optimization (`node:18-alpine`)
+- [x] Docker Image Building & Tagging (`docker build -t`)
+- [x] Container Lifecycle, Port Binding & Detached Mode (`docker run -d -p --name`)
+- [x] Container Architecture vs. Hypervisors (`dockerd` & Docker Hub)

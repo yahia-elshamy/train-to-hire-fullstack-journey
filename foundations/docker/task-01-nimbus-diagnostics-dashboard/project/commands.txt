@@ -1,0 +1,5 @@
+# Build the Docker image and tag it exactly as nimbus-diagnostics:v1
+docker build -t nimbus-diagnostics:v1 .
+
+# Run the container named diag-dashboard in detached mode, binding host port 3000 to container port 3000
+docker run -d -p 3000:3000 --name diag-dashboard nimbus-diagnostics:v1

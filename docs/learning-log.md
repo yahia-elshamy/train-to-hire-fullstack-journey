@@ -13,3 +13,7 @@
 ### Foundations: SQL (Task 01)
 - **Completed:** [Task 01: Executive Sales Report — Multi-Table Joins & Data Quality](../foundations/sql/task-01-executive-sales-report/)
 - **Key Takeaway:** Built a multi-table PostgreSQL aggregation query (`INNER JOIN`, `SUM`, `GROUP BY`, `HAVING`) to report high-value Tech sales and used a `LEFT JOIN` anti-join (`WHERE C.id IS NULL`) to uncover 3 orphan orders ($950.00 in unattributed revenue) hidden by standard inner joins.
+
+### Foundations: Docker (Task 01)
+- **Completed:** [Task 01: Containerize the Nimbus Diagnostics Dashboard](../foundations/docker/task-01-nimbus-diagnostics-dashboard/)
+- **Key Takeaway:** Containerized a Node.js diagnostic dashboard using `node:18-alpine` with optimized layer caching, tagged the image as `nimbus-diagnostics:v1`, and ran it in detached mode with port mapping (`3000:3000`) while documenting the role of `dockerd` and Docker Hub.
