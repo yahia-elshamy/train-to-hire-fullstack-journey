@@ -48,6 +48,7 @@ technical exercises, sprint projects, and final graduation project.
 | **Linux** | [ML Data Preprocessing Log Cleanup Pipeline](./foundations/linux/task-02-ml-log-preprocessing-pipeline/) | Shell One-Liner Pipeline & MLOps Proposal | ✅ Completed |
 | **SQL** | [Executive Sales Report: Multi-Table Joins & Data Quality](./foundations/sql/task-01-executive-sales-report/) | Multi-Table SQL Script, CSV Export & Data Quality Report | ✅ Completed |
 | **Docker** | [Containerize the Nimbus Diagnostics Dashboard](./foundations/docker/task-01-nimbus-diagnostics-dashboard/) | Dockerfile, Docker CLI & Architecture Notes | ✅ Completed |
+| **GenAI** | [Multi-Lingual Chatbot Strategy & Gemini Prototype](./foundations/genai/task-01-multilingual-chatbot-strategy-prototype/) | Strategy Memo (BLEU & HITL) and Negative-Prompting Prototype | ✅ Completed |
 
 ## Sprint Projects
 

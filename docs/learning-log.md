@@ -17,3 +17,7 @@
 ### Foundations: Docker (Task 01)
 - **Completed:** [Task 01: Containerize the Nimbus Diagnostics Dashboard](../foundations/docker/task-01-nimbus-diagnostics-dashboard/)
 - **Key Takeaway:** Containerized a Node.js diagnostic dashboard using `node:18-alpine` with optimized layer caching, tagged the image as `nimbus-diagnostics:v1`, and ran it in detached mode with port mapping (`3000:3000`) while documenting the role of `dockerd` and Docker Hub.
+
+### Foundations: GenAI (Task 01)
+- **Completed:** [Task 01: Multi-Lingual Chatbot Strategy and Gemini API Prototype](../foundations/genai/task-01-multilingual-chatbot-strategy-prototype/)
+- **Key Takeaway:** Drafted an executive memo justifying generative AI for multi-lingual support, scoped BLEU for translation alongside HITL/A-B testing for open-ended chat, and built a Python prototype with negative prompting and `try-except` handling.

@@ -25,3 +25,9 @@
 - [x] Docker Image Building & Tagging (`docker build -t`)
 - [x] Container Lifecycle, Port Binding & Detached Mode (`docker run -d -p --name`)
 - [x] Container Architecture vs. Hypervisors (`dockerd` & Docker Hub)
+
+### Generative AI & Prompt Engineering (Gemini API)
+- [x] Generative vs. Discriminative Architecture Comparison
+- [x] Negative Prompting & Safety Guardrails Design
+- [x] Translation Evaluation with BLEU vs. HITL & A/B Testing for Chat
+- [x] Python Prototype with Environment-Based API Key & Error Handling
