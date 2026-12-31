@@ -31,3 +31,9 @@
 - [x] Negative Prompting & Safety Guardrails Design
 - [x] Translation Evaluation with BLEU vs. HITL & A/B Testing for Chat
 - [x] Python Prototype with Environment-Based API Key & Error Handling
+
+### Web & Static Foundations (Sprint 01)
+- [x] Static vs. Dynamic Website Architecture
+- [x] HTTP Methods (`GET` vs. `POST`) for Lead Capture
+- [x] Client-Side Validation Rules & Data Quality
+- [x] Client-Server Workflow Design & CSV Storage Planning

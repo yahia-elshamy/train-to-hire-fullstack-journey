@@ -21,3 +21,7 @@
 ### Foundations: GenAI (Task 01)
 - **Completed:** [Task 01: Multi-Lingual Chatbot Strategy and Gemini API Prototype](../foundations/genai/task-01-multilingual-chatbot-strategy-prototype/)
 - **Key Takeaway:** Drafted an executive memo justifying generative AI for multi-lingual support, scoped BLEU for translation alongside HITL/A-B testing for open-ended chat, and built a Python prototype with negative prompting and `try-except` handling.
+
+### Sprint 01 — Web Foundations (Task 01)
+- **Completed:** [Designing a Custom Lead Capture Workflow for Dot Bookstore](../sprints/sprint-01-web-foundations/tasks/task-01-dot-bookstore-lead-capture/)
+- **Key Takeaway:** Mapped out how a static site transitions to a lead-capture workflow by documenting HTTP `POST` request semantics, client-side validation rules, and a CSV append-only storage design on the server.

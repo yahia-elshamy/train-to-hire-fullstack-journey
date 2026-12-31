@@ -1,0 +1,26 @@
+# Sprint 01: Web Foundations (HTML, CSS & JavaScript)
+
+## Overview
+This sprint establishes the foundational concepts of web development and client-server architecture. It covers how static websites operate, how browsers communicate with servers over HTTP, and how to design clean, structured front-end workflows before moving into dynamic JavaScript and backend development.
+
+## Objectives
+- Understand the architecture and limitations of purely static HTML/CSS websites.
+- Contrast HTTP `GET` and `POST` request semantics for data retrieval versus form submission.
+- Evaluate third-party form solutions against custom backend scripts.
+- Design end-to-end client-server lead-capture workflows with client-side validation and structured server-side storage (`CSV`).
+
+## Tasks
+
+| Task | Description | Deliverable | Status |
+| :--- | :--- | :--- | :---: |
+| [Task 01: Dot Bookstore Lead Capture Workflow](./tasks/task-01-dot-bookstore-lead-capture/) | Concept summary comparing static limitations, Google Forms vs. custom backend, HTTP `GET` vs. `POST`, and an annotated client-server CSV workflow. | `concept_summary.md` & `lead_capture_workflow.md` | ✅ Completed |
+
+## Project
+- *Sprint Project:* To be added once assigned.
+
+## Key Concepts Covered
+- Static vs. Dynamic Websites
+- Client-Server Architecture
+- HTTP Methods (`GET` vs. `POST`)
+- Client-Side Form Validation
+- Structured Append-Only Storage (`CSV`)

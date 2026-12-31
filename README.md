@@ -30,7 +30,7 @@ technical exercises, sprint projects, and final graduation project.
 
 | Sprint | Topic                         | Status         |
 | ------ | ----------------------------- | -------------- |
-| 01     | Web Foundations               | ⏳ Not Started |
+| [Sprint 01](./sprints/sprint-01-web-foundations/)     | Web Foundations               | 🚧 In Progress |
 | 02     | JavaScript & TypeScript       | ⏳ Not Started |
 | 03     | Node.js Fundamentals          | ⏳ Not Started |
 | 04     | REST APIs with Express        | ⏳ Not Started |
@@ -67,9 +67,9 @@ projects, and technical documentation.
 
 Yahia Ahmed Mohamed
 
-- [LinkedIn](https://linkedin.com/in/yahia-el-shamy)
+- [LinkedIn](https://www.linkedin.com/in/yahia-el-shamy/)
 - [Portfolio](https://yahia-elshamy.vercel.app/)
-- [GitHub](https://github.com/YOUR_USERNAME)
+- [GitHub](https://github.com/yahia-elshamy)
 
 ---
 
