@@ -25,3 +25,7 @@
 ### Sprint 01 — Web Foundations (Task 01)
 - **Completed:** [Designing a Custom Lead Capture Workflow for Dot Bookstore](../sprints/sprint-01-web-foundations/tasks/task-01-dot-bookstore-lead-capture/)
 - **Key Takeaway:** Mapped out how a static site transitions to a lead-capture workflow by documenting HTTP `POST` request semantics, client-side validation rules, and a CSV append-only storage design on the server.
+
+### Sprint 01 — Web Foundations (Lab 01)
+- **Completed:** [Lab 01: Dot Bookstore Lead Capture in Postman](../sprints/sprint-01-web-foundations/labs/lab-01-dot-bookstore-postman/)
+- **Key Takeaway:** Mapped the out-of-stock lead-capture workflow and verified 8 ordered HTTP requests against `httpbin.org` in Postman using environment variables, `Bearer` auth checks, a `No Auth -> 401` negative test, and 15/15 passing post-response assertions (keeping `sales_token` cleared before export/commit).

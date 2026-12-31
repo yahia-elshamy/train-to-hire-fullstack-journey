@@ -37,3 +37,9 @@
 - [x] HTTP Methods (`GET` vs. `POST`) for Lead Capture
 - [x] Client-Side Validation Rules & Data Quality
 - [x] Client-Server Workflow Design & CSV Storage Planning
+
+### HTTP, APIs & Postman (Sprint 01 — Lab 01)
+- [x] HTTP Method Semantics & Idempotency (`GET`, `POST`, `PATCH`, `DELETE`)
+- [x] Postman Environment Variables & Secret Hygiene (`sales_token`)
+- [x] Automated Post-Response Assertions (`pm.test`) & Collection Runner
+- [x] Negative Auth Testing (`401 Unauthorized` with `No Auth`)

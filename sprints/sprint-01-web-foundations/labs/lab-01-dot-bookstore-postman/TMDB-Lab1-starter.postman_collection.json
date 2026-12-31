@@ -1,0 +1,613 @@
+{
+  "info": {
+    "name": "Lab 1 · TMDB API (starter)",
+    "description": "Lab 1 starter collection: all requests are ready, but there are no scripts or tests yet. Follow the Code Lab to add them.\n\n**Part A** (TMDB v3): GET, POST, DELETE.\n**Part B** (TMDB v4 lists): PUT, plus POST, GET, DELETE.\n\nSetup: import this collection and the environment, select the environment, paste your TMDB API Read Access Token into access_token, and send 01.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "auth": {
+    "type": "bearer",
+    "bearer": [
+      {
+        "key": "token",
+        "value": "{{access_token}}",
+        "type": "string"
+      }
+    ]
+  },
+  "item": [
+    {
+      "name": "Part A · TMDB v3 — GET, POST, DELETE",
+      "item": [
+        {
+          "name": "01 · Validate access token",
+          "event": [],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/authentication",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "authentication"
+              ]
+            },
+            "description": "GET · Checks your token. Auth is inherited from the collection."
+          },
+          "response": []
+        },
+        {
+          "name": "02 · Get API configuration",
+          "event": [],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/configuration",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "configuration"
+              ]
+            },
+            "description": "GET · Simple body check."
+          },
+          "response": []
+        },
+        {
+          "name": "03 · Create guest session",
+          "event": [],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/authentication/guest_session/new",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "authentication",
+                "guest_session",
+                "new"
+              ]
+            },
+            "description": "GET · Saves guest_session_id for requests 07–09."
+          },
+          "response": []
+        },
+        {
+          "name": "04 · Search movies by title",
+          "event": [],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/search/movie?query={{search_query}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "search",
+                "movie"
+              ],
+              "query": [
+                {
+                  "key": "query",
+                  "value": "{{search_query}}"
+                }
+              ]
+            },
+            "description": "GET · Query parameter from the environment. Saves the first result as movie_id."
+          },
+          "response": []
+        },
+        {
+          "name": "05 · Get movie details",
+          "event": [],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/movie/:movie_id",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "movie",
+                ":movie_id"
+              ],
+              "variable": [
+                {
+                  "key": "movie_id",
+                  "value": "{{movie_id}}"
+                }
+              ]
+            },
+            "description": "GET · Path variable :movie_id comes from request 04."
+          },
+          "response": []
+        },
+        {
+          "name": "06 · Discover movies",
+          "event": [],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/discover/movie?primary_release_year=2010&sort_by=popularity.desc",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "discover",
+                "movie"
+              ],
+              "query": [
+                {
+                  "key": "primary_release_year",
+                  "value": "2010"
+                },
+                {
+                  "key": "sort_by",
+                  "value": "popularity.desc"
+                }
+              ]
+            },
+            "description": "GET · Several query parameters."
+          },
+          "response": []
+        },
+        {
+          "name": "07 · Rate a movie",
+          "event": [],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url}}/movie/:movie_id/rating?guest_session_id={{guest_session_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "movie",
+                ":movie_id",
+                "rating"
+              ],
+              "query": [
+                {
+                  "key": "guest_session_id",
+                  "value": "{{guest_session_id}}"
+                }
+              ],
+              "variable": [
+                {
+                  "key": "movie_id",
+                  "value": "{{movie_id}}"
+                }
+              ]
+            },
+            "description": "POST · JSON body using rating_value from the environment (0.5–10).",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"value\": {{rating_value}}\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "08 · List my rated movies",
+          "event": [],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/guest_session/:guest_session_id/rated/movies",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "guest_session",
+                ":guest_session_id",
+                "rated",
+                "movies"
+              ],
+              "variable": [
+                {
+                  "key": "guest_session_id",
+                  "value": "{{guest_session_id}}"
+                }
+              ]
+            },
+            "description": "GET · Your rating from 07 should appear here (can take a few seconds)."
+          },
+          "response": []
+        },
+        {
+          "name": "09 · Delete my rating",
+          "event": [],
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/movie/:movie_id/rating?guest_session_id={{guest_session_id}}",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "movie",
+                ":movie_id",
+                "rating"
+              ],
+              "query": [
+                {
+                  "key": "guest_session_id",
+                  "value": "{{guest_session_id}}"
+                }
+              ],
+              "variable": [
+                {
+                  "key": "movie_id",
+                  "value": "{{movie_id}}"
+                }
+              ]
+            },
+            "description": "DELETE · Removes the rating from 07."
+          },
+          "response": []
+        },
+        {
+          "name": "10 · No token → 401",
+          "event": [],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/movie/:movie_id",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "movie",
+                ":movie_id"
+              ],
+              "variable": [
+                {
+                  "key": "movie_id",
+                  "value": "{{movie_id}}"
+                }
+              ]
+            },
+            "description": "GET · Negative test. Auth is set to No Auth, so TMDB must refuse.",
+            "auth": {
+              "type": "noauth"
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Part B · TMDB v4 lists — PUT",
+      "description": "Folder auth: Bearer {{user_access_token}}. B1 and B2 use {{access_token}} instead.\n\nSend B1, open approve_url (environment) in your browser and approve, then send B2. Then send B3–B8 in order.",
+      "auth": {
+        "type": "bearer",
+        "bearer": [
+          {
+            "key": "token",
+            "value": "{{user_access_token}}",
+            "type": "string"
+          }
+        ]
+      },
+      "item": [
+        {
+          "name": "B1 · Create request token",
+          "event": [],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url_v4}}/auth/request_token",
+              "host": [
+                "{{base_url_v4}}"
+              ],
+              "path": [
+                "auth",
+                "request_token"
+              ]
+            },
+            "description": "POST · Step 1 of user approval. After sending, copy `approve_url` from the environment, open it in your browser, approve on themoviedb.org, then send B2.",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{access_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "B2 · Get user access token",
+          "event": [],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url_v4}}/auth/access_token",
+              "host": [
+                "{{base_url_v4}}"
+              ],
+              "path": [
+                "auth",
+                "access_token"
+              ]
+            },
+            "description": "POST · Works only after you approved the link from B1. Saves user_access_token.",
+            "auth": {
+              "type": "bearer",
+              "bearer": [
+                {
+                  "key": "token",
+                  "value": "{{access_token}}",
+                  "type": "string"
+                }
+              ]
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"request_token\": \"{{request_token}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "B3 · Create a list",
+          "event": [],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url_v4}}/list",
+              "host": [
+                "{{base_url_v4}}"
+              ],
+              "path": [
+                "list"
+              ]
+            },
+            "description": "POST · Uses the folder's auth (user_access_token). Saves list_id.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"{{list_name}}\",\n  \"iso_639_1\": \"en\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "B4 · Add the movie to the list",
+          "event": [],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url_v4}}/list/:list_id/items",
+              "host": [
+                "{{base_url_v4}}"
+              ],
+              "path": [
+                "list",
+                ":list_id",
+                "items"
+              ],
+              "variable": [
+                {
+                  "key": "list_id",
+                  "value": "{{list_id}}"
+                }
+              ]
+            },
+            "description": "POST · Uses movie_id from Part A.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"items\": [\n    { \"media_type\": \"movie\", \"media_id\": {{movie_id}} }\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "B5 · PUT — Update list details",
+          "event": [],
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url_v4}}/list/:list_id",
+              "host": [
+                "{{base_url_v4}}"
+              ],
+              "path": [
+                "list",
+                ":list_id"
+              ],
+              "variable": [
+                {
+                  "key": "list_id",
+                  "value": "{{list_id}}"
+                }
+              ]
+            },
+            "description": "PUT · Updates the list description from the environment.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"description\": \"{{list_description}}\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "B6 · PUT — Update item comment",
+          "event": [],
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "url": {
+              "raw": "{{base_url_v4}}/list/:list_id/items",
+              "host": [
+                "{{base_url_v4}}"
+              ],
+              "path": [
+                "list",
+                ":list_id",
+                "items"
+              ],
+              "variable": [
+                {
+                  "key": "list_id",
+                  "value": "{{list_id}}"
+                }
+              ]
+            },
+            "description": "PUT · Updates the comment on the movie, using item_comment from the environment.",
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"items\": [\n    { \"media_type\": \"movie\", \"media_id\": {{movie_id}}, \"comment\": \"{{item_comment}}\" }\n  ]\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "B7 · Check the list",
+          "event": [],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url_v4}}/list/:list_id",
+              "host": [
+                "{{base_url_v4}}"
+              ],
+              "path": [
+                "list",
+                ":list_id"
+              ],
+              "variable": [
+                {
+                  "key": "list_id",
+                  "value": "{{list_id}}"
+                }
+              ]
+            },
+            "description": "GET · Reads the list back to confirm the PUT in B5 worked."
+          },
+          "response": []
+        },
+        {
+          "name": "B8 · Delete the list",
+          "event": [],
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url_v4}}/list/:list_id",
+              "host": [
+                "{{base_url_v4}}"
+              ],
+              "path": [
+                "list",
+                ":list_id"
+              ],
+              "variable": [
+                {
+                  "key": "list_id",
+                  "value": "{{list_id}}"
+                }
+              ]
+            },
+            "description": "DELETE · Cleans up the list."
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}

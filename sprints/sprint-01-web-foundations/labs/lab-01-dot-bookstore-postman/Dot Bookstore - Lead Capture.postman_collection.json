@@ -1,0 +1,309 @@
+{
+  "info": {
+    "_postman_id": "ab84adcd-2de9-4173-8531-0978f7bd85c2",
+    "name": "Dot Bookstore - Lead Capture",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51930095"
+  },
+  "item": [
+    {
+      "name": "01 · Open book page",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status is 200', () => pm.response.to.have.status(200));",
+              "pm.test('HTML returned', () => pm.expect(pm.response.text()).to.include('Herman Melville'));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{page_url}}",
+          "host": [
+            "{{page_url}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "02 · Submit lead (POST)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status is 200', () => pm.response.to.have.status(200));",
+              "pm.test('Email was sent', () => pm.expect(pm.response.json().json.email).to.eql(pm.environment.get('lead_email')));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"{{lead_name}}\",\n  \"email\": \"{{lead_email}}\",\n  \"interest\": \"{{lead_interest}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/leads",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "leads"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "03 · Submit lead missing email (error case)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('httpbin echoes 200', () => pm.response.to.have.status(200));",
+              "pm.test('Email is missing in payload', () => pm.expect(pm.response.json().json.email).to.be.undefined);"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"{{lead_name}}\",\n  \"interest\": \"{{lead_interest}}\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/leads",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "leads"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "04 · Sales auth check (Bearer)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status is 200 with token', () => pm.response.to.have.status(200));",
+              "pm.test('Authenticated flag is true', () => pm.expect(pm.response.json().authenticated).to.eql(true));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{sales_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{auth_url}}",
+          "host": [
+            "{{auth_url}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "05 · Sales without token (No Auth -> 401)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Refused with 401', () => pm.response.to.have.status(401));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "noauth"
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{auth_url}}",
+          "host": [
+            "{{auth_url}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "06 · Sales views leads",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status is 200', () => pm.response.to.have.status(200));",
+              "pm.test('Method is GET', () => pm.expect(pm.response.json().method).to.eql('GET'));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{sales_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/leads",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "leads"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "07 · Sales marks contacted (PATCH)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status is 200', () => pm.response.to.have.status(200));",
+              "pm.test('Status is contacted', () => pm.expect(pm.response.json().json.status).to.eql('contacted'));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{sales_token}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"status\": \"contacted\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "{{base_url}}/leads/{{lead_id}}",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "leads",
+            "{{lead_id}}"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "08 · Visitor unsubscribes (DELETE)",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status is 200', () => pm.response.to.have.status(200));",
+              "pm.test('Method is DELETE', () => pm.expect(pm.response.json().method).to.eql('DELETE'));"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/leads/{{lead_id}}",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "leads",
+            "{{lead_id}}"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
