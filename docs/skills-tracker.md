@@ -43,3 +43,7 @@
 - [x] Postman Environment Variables & Secret Hygiene (`sales_token`)
 - [x] Automated Post-Response Assertions (`pm.test`) & Collection Runner
 - [x] Negative Auth Testing (`401 Unauthorized` with `No Auth`)
+
+### Sprint 01 — Web Foundations (Lab 02)
+- [x] Git Branching, Pull Request Reviews & Merge Workflow
+- [x] Lighthouse Mobile Audits & Before/After HTML Reporting

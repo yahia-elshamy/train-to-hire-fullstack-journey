@@ -29,3 +29,7 @@
 ### Sprint 01 — Web Foundations (Lab 01)
 - **Completed:** [Lab 01: Dot Bookstore Lead Capture in Postman](../sprints/sprint-01-web-foundations/labs/lab-01-dot-bookstore-postman/)
 - **Key Takeaway:** Mapped the out-of-stock lead-capture workflow and verified 8 ordered HTTP requests against `httpbin.org` in Postman using environment variables, `Bearer` auth checks, a `No Auth -> 401` negative test, and 15/15 passing post-response assertions (keeping `sales_token` cleared before export/commit).
+
+### Sprint 01 — Web Foundations (Lab 02)
+- **Completed:** [Lab 02: Dot Bookstore Page & Overhaul Proposal](../sprints/sprint-01-web-foundations/labs/lab-02-dot-bookstore-page/)
+- **Key Takeaway:** Verified the live GitHub Pages deployment, captured before/after Lighthouse Mobile audits, and completed the proposal workflow through a reviewed and merged pull request.
