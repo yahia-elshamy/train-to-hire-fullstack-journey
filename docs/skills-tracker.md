@@ -32,7 +32,7 @@
 - [x] Translation Evaluation with BLEU vs. HITL & A/B Testing for Chat
 - [x] Python Prototype with Environment-Based API Key & Error Handling
 
-### Web & Static Foundations (Sprint 01)
+### Web & Static Foundations (Sprint 01 — Task 01)
 - [x] Static vs. Dynamic Website Architecture
 - [x] HTTP Methods (`GET` vs. `POST`) for Lead Capture
 - [x] Client-Side Validation Rules & Data Quality
@@ -44,6 +44,13 @@
 - [x] Automated Post-Response Assertions (`pm.test`) & Collection Runner
 - [x] Negative Auth Testing (`401 Unauthorized` with `No Auth`)
 
-### Sprint 01 — Web Foundations (Lab 02)
+### Web Foundations & Audits (Sprint 01 — Lab 02)
 - [x] Git Branching, Pull Request Reviews & Merge Workflow
 - [x] Lighthouse Mobile Audits & Before/After HTML Reporting
+
+### Web Development Basics (Sprint 01 — Task 02)
+- [x] Front-End vs. Back-End Separation of Concerns & W3C Standards
+- [x] Shared Hosting Limitations vs. Modern Scalable Architecture
+- [x] UI/UX Redesign Proposals (Layout, Font Hierarchy, Component Spacing & Mobile Usability)
+- [x] Search Visibility Fundamentals (`SEO`, `SERP`, `SMO`) & Figma User Piloting
+- [x] Non-Technical Stakeholder Communication & Analogy-Based Terminology Documentation

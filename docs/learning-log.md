@@ -33,3 +33,7 @@
 ### Sprint 01 — Web Foundations (Lab 02)
 - **Completed:** [Lab 02: Dot Bookstore Page & Overhaul Proposal](../sprints/sprint-01-web-foundations/labs/lab-02-dot-bookstore-page/)
 - **Key Takeaway:** Verified the live GitHub Pages deployment, captured before/after Lighthouse Mobile audits, and completed the proposal workflow through a reviewed and merged pull request.
+
+### Sprint 01 — Web Foundations (Task 02)
+- **Completed:** [Task 02: Nature's Pantry Website Overhaul Proposal](../sprints/sprint-01-web-foundations/tasks/task-02-natures-pantry-overhaul-proposal/)
+- **Key Takeaway:** Drafted a 4-part executive email proposal explaining static vs. dynamic sites, front-end/back-end separation of concerns, W3C standards, migrating off Shared Hosting, UI/UX redesign elements, SEO/SERP/SMO differences, and Figma user piloting—paired with an analogy-based client terminology summary.

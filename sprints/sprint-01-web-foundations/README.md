@@ -9,13 +9,14 @@ This sprint establishes the foundational concepts of web development and client-
 - Evaluate third-party form solutions against custom backend scripts.
 - Design end-to-end client-server lead-capture workflows with client-side validation and structured server-side storage (`CSV`).
 
-## Tasks
+## Tasks & Labs
 
-| Task | Description | Deliverable | Status |
-| :--- | :--- | :--- | :---: |
-| [Task 01: Dot Bookstore Lead Capture Workflow](./tasks/task-01-dot-bookstore-lead-capture/) | Concept summary comparing static limitations, Google Forms vs. custom backend, HTTP `GET` vs. `POST`, and an annotated client-server CSV workflow. | `concept_summary.md` & `lead_capture_workflow.md` | ✅ Completed |
-| Lab 01 | [Dot Bookstore Lead Capture in Postman](./labs/lab-01-dot-bookstore-postman/) | Postman Collection (`httpbin.org`), Environment & Flow Map (`15/15` tests passed) | ✅ Completed |
-| [Lab 02: Dot Bookstore Page & Overhaul Proposal](./sprints/sprint-01-web-foundations/labs/lab-02-dot-bookstore-page/) | Published GitHub Pages site, Lighthouse audits, and merged PR proposal (`proposal.md`) | Landing Page, Reports & Proposal | ✅ Completed |
+| Type | Item | Description | Deliverable | Status |
+| :--- | :--- | :--- | :--- | :---: |
+| Task | [Task 01: Dot Bookstore Lead Capture Workflow](./tasks/task-01-dot-bookstore-lead-capture/) | Concept summary comparing static limitations, Google Forms vs. custom backend, HTTP `GET` vs. `POST`, and an annotated CSV workflow. | `concept_summary.md` & `lead_capture_workflow.md` | ✅ Completed |
+| Lab | [Lab 01: Dot Bookstore Lead Capture in Postman](./labs/lab-01-dot-bookstore-postman/) | Postman Collection (`httpbin.org`), Environment & Flow Map (`15/15` tests passed). | Collection, Environment & Answers | ✅ Completed |
+| Lab | [Lab 02: Dot Bookstore Page & Overhaul Proposal](./labs/lab-02-dot-bookstore-page/) | Published GitHub Pages site, Lighthouse audits, and merged PR proposal (`proposal.md`). | Landing Page, Reports & Proposal | ✅ Completed |
+| Task | [Task 02: Nature's Pantry Website Overhaul Proposal](./tasks/task-02-natures-pantry-overhaul-proposal/) | Client-facing 4-part e-commerce overhaul proposal and analogy-based terminology summary. | `overhaul_project_plan_outline.md` & `client_terminology_summary.md` | ✅ Completed |
 
 ## Project
 - *Sprint Project:* To be added once assigned.
