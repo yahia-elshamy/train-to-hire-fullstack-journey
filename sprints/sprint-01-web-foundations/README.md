@@ -15,7 +15,7 @@ This sprint establishes the foundational concepts of web development and client-
 | :--- | :--- | :--- | :---: |
 | [Task 01: Dot Bookstore Lead Capture Workflow](./tasks/task-01-dot-bookstore-lead-capture/) | Concept summary comparing static limitations, Google Forms vs. custom backend, HTTP `GET` vs. `POST`, and an annotated client-server CSV workflow. | `concept_summary.md` & `lead_capture_workflow.md` | ✅ Completed |
 | Lab 01 | [Dot Bookstore Lead Capture in Postman](./labs/lab-01-dot-bookstore-postman/) | Postman Collection (`httpbin.org`), Environment & Flow Map (`15/15` tests passed) | ✅ Completed |
-| [Lab 02: Dot Bookstore Page & Overhaul Proposal](./sprints/sprint-01-web-foundations/labs/lab-02-dot-bookstore-page/) | Published GitHub Pages site, Lighthouse audits, and merged PR proposal (`proposal.md`) | Landing Page, Reports & Proposal | ✅ Completed |
+| [Lab 02: Dot Bookstore Page & Overhaul Proposal](./sprints/sprint-01-web-foundations/labs/lab-02-website-overhaul-proposal/) | Published GitHub Pages site, Lighthouse audits, and merged PR proposal (`proposal.md`) | Landing Page, Reports & Proposal | ✅ Completed |
 
 ## Project
 - *Sprint Project:* To be added once assigned.
